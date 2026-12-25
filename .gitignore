@@ -1,3 +1,4 @@
 .DS_Store
 shipcheck-report.md
 __pycache__/
+dist/
